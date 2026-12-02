@@ -11,7 +11,7 @@ in
     enable = true;
     package = pkgs.rofi;
     # package = pkgs.rofi-wayland;
-    # font = "IoskeleyMono Nerd Font 14";
+    # font = "IoskeleyMonoTerm Nerd Font Mono 14";
     extraConfig = {
       dpi = dpiAdjustment;
     };

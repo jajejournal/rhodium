@@ -105,7 +105,7 @@ let
 
       --font-interface: "Work Sans", "Inter", system-ui, sans-serif;
       --font-text: "Work Sans", "Inter", system-ui, sans-serif;
-      --font-monospace: "IoskeleyMono Nerd Font", "JetBrains Mono", monospace;
+      --font-monospace: "IoskeleyMonoTerm Nerd Font Mono", "JetBrains Mono", monospace;
       --font-text-size: 16px;
       --font-ui-small: 13px;
       --font-ui-medium: 15px;

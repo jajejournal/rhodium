@@ -1,7 +1,15 @@
 { pkgs, ... }:
 {
+  # The rice font (see overlays/fonts.nix). Installed system-wide and set as the
+  # default `monospace` family, so generic requests resolve to it on every
+  # session. Written to 52-nixos-default-fonts.conf, the same slot NixOS uses
+  # for DejaVu.
+  fonts.fontconfig.defaultFonts.monospace = [ "IoskeleyMonoTerm Nerd Font Mono" ];
+
   fonts.packages = with pkgs; [
     # Monospace
+    rhodium-fonts
+
     fira-code
     fira-code-symbols
     nerd-fonts.fira-code

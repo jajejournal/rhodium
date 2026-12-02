@@ -22,14 +22,14 @@
 
       # --- Font Configuration ---
       font = {
-        normal = [ "IoskeleyMono Nerd Font" ];
+        normal = [ "IoskeleyMonoTerm Nerd Font Mono" ];
         size = 12.0;
         hinting = "full";
         edging = "antialias";
 
         # --- Font Features ---
         features = {
-          "IoskeleyMono Nerd Font" = [
+          "IoskeleyMonoTerm Nerd Font Mono" = [
             "+ss01" # Alternate a
             "+ss02" # Alternate g
             "+ss03" # Alternate r

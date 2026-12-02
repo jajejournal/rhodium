@@ -107,7 +107,7 @@
     ioskeley-mono = {
       enable = true;
       package = pkgs.rhodium-fonts;
-      name = "IoskeleyMono Nerd Font";
+      name = "IoskeleyMonoTerm Nerd Font Mono";
       style = "Monospace";
       licenseInfo = "Free (SIL OFL)";
     };

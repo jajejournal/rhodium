@@ -116,6 +116,12 @@ in
   # Writes org/gnome/desktop/interface color-scheme=prefer-dark and friends.
   dconf.enable = true;
 
+  # GTK apps read their monospace face from GSettings, not from fontconfig
+  # (GNOME Text Editor, some dialogs). Point that key at the rice font too so
+  # the default is global instead of terminal-only.
+  dconf.settings."org/gnome/desktop/interface".monospace-font-name =
+    "${config.theme.fonts.fontFamilyMono} 11";
+
   # Qt
   qt = {
     enable = true;

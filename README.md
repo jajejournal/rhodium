@@ -36,7 +36,7 @@ paid software is removed.
 | Lock screen | hyprlock |
 | Display manager | greetd — login prompt (tuigreet), autologin opt-in |
 | Theme | chiaroscuro (Kanso) — GTK and Qt |
-| Fonts | IoskeleyMono Nerd Font (free Berkeley Mono look-alike) |
+| Fonts | IoskeleyMonoTerm Nerd Font Mono (free Berkeley Mono look-alike) |
 | AI agents | codex, gemini-cli, claude-code, aider |
 
 Press **Super + F1** at any time for the searchable keybind menu; `Super + Shift + F1`
@@ -229,7 +229,7 @@ Nothing sensitive is stored in this repository.
 
 - **Removed the private `iridium-rh` flake input.** Upstream pulled Berkeley Mono (paid) and
   Server Mono from a private repo over SSH, which made the flake unbuildable for anyone
-  else. Replaced with the free (SIL OFL) **IoskeleyMono Nerd Font** (a Berkeley
+  else. Replaced with the free (SIL OFL) **IoskeleyMonoTerm Nerd Font Mono** (a Berkeley
   Mono look-alike, taken from `nixpkgs-unstable`).
 - **Removed the hardcoded personal SSH key** and the private `identityFile` — now an opt-in
   module option (`rhSsh.authorizedKeys`).

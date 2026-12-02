@@ -9,7 +9,7 @@ scaling=fill
 color=1a1a1aff
 
 # Typography
-font=IoskeleyMono Nerd Font
+font=IoskeleyMonoTerm Nerd Font Mono
 font-size=14
 
 # Indicator positioning
