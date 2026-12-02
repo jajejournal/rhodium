@@ -229,8 +229,10 @@ Nothing sensitive is stored in this repository.
 
 - **Removed the private `iridium-rh` flake input.** Upstream pulled Berkeley Mono (paid) and
   Server Mono from a private repo over SSH, which made the flake unbuildable for anyone
-  else. Replaced with the free (SIL OFL) **IoskeleyMonoTerm Nerd Font Mono** (a Berkeley
-  Mono look-alike, taken from `nixpkgs-unstable`).
+  else. Replaced with the free (SIL OFL) **IoskeleyMonoTerm Nerd Font Mono**, a Berkeley
+  Mono look-alike pinned to 2.2.0 in `overlays/fonts.nix`. The NFM build is a true
+  monospace (one-cell advances, `spacing=100`) and is installed as the system default
+  (`fonts.fontconfig.defaultFonts.monospace` + the GTK `monospace-font-name` setting).
 - **Removed the hardcoded personal SSH key** and the private `identityFile` — now an opt-in
   module option (`rhSsh.authorizedKeys`).
 - **All personal data moved into `data/`** (usernames, emails, hostnames, monitors).
