@@ -1,7 +1,7 @@
 {
   waybarModules = {
     "custom/separator" = {
-      format = " │ ";
+      format = "│";
       tooltip = false;
     };
   };
