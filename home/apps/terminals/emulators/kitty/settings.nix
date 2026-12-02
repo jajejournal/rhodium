@@ -1,7 +1,7 @@
 { ... }:
 {
   programs.kitty = {
-    font.name = "JetBrainsMono Nerd Font";
+    font.name = "IoskeleyMono Nerd Font";
     font.size = 12;
 
     settings = {

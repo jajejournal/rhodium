@@ -11,7 +11,7 @@
       theme = "kanso";
 
       # Typography
-      font-family = "JetBrainsMono Nerd Font";
+      font-family = "IoskeleyMono Nerd Font";
       font-style = "Regular";
       # font-size = 13;
 

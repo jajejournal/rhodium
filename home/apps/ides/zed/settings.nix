@@ -3,8 +3,8 @@
   programs.zed-editor = {
     userSettings = {
       # --- Appearance ---
-      buffer_font_family = "JetBrainsMono Nerd Font";
-      # buffer_font_family = "JetBrainsMono Nerd Font";
+      buffer_font_family = "IoskeleyMono Nerd Font";
+      # buffer_font_family = "IoskeleyMono Nerd Font";
 
       buffer_font_size = 15;
       buffer_font_weight = 300;

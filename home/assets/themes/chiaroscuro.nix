@@ -39,8 +39,8 @@ in
         warning-surface = colorTokens.extras."warning-surface-dark";
       };
       fonts = {
-        fontFamilyMono = fontTokens.monospace.jetbrains-mono.name;
-        fontFamilyMonoIcons = fontTokens.monospace.jetbrains-mono.name;
+        fontFamilyMono = fontTokens.monospace.ioskeley-mono.name;
+        fontFamilyMonoIcons = fontTokens.monospace.ioskeley-mono.name;
         fontSize = 14;
       };
       icons = {
@@ -83,8 +83,8 @@ in
         warning-surface = colorTokens.extras."warning-surface-light";
       };
       fonts = {
-        fontFamilyMono = fontTokens.monospace.jetbrains-mono.name;
-        fontFamilyMonoIcons = fontTokens.monospace.jetbrains-mono.name;
+        fontFamilyMono = fontTokens.monospace.ioskeley-mono.name;
+        fontFamilyMonoIcons = fontTokens.monospace.ioskeley-mono.name;
         fontSize = 14;
       };
       icons = {

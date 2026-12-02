@@ -16,7 +16,7 @@
         separator_height = 1;
 
         # Typography
-        font = "JetBrains Mono Nerd Font 10";
+        font = "IoskeleyMono Nerd Font 10";
 
         # Spacing
         padding = 8;

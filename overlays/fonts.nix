@@ -1,4 +1,4 @@
-{ ... }:
+{ inputs, ... }:
 final: prev: {
   # ───────────────────────────────────────────────────────────────────────────
   # rhodium-fonts
@@ -8,13 +8,18 @@ final: prev: {
   # unbuildable for anyone without access to that private repo.
   #
   # We replace it with a FREE (SIL OFL) Nerd Font so the system builds anywhere.
-  # The font family name used across the configs is "JetBrainsMono Nerd Font".
+  # The font family name used across the configs is "IoskeleyMono Nerd Font".
+  #
+  # Ioskeley Mono is Berkeley Mono's free look-alike. It lives in
+  # `nixpkgs-unstable` (NOT in the pinned 25.11 nixpkgs), hence the explicit
+  # input reference. Available variants: normal-NF, normal-term-NF (terminal
+  # metrics), condensed-NF, semiCondensed-NF, plus -NL (no ligatures) variants.
   #
   # Want a different one? Any `pkgs.nerd-fonts.*` attr works, e.g.:
   #   prev.nerd-fonts.maple-mono
   #   prev.nerd-fonts.iosevka
   #   prev.nerd-fonts.commit-mono
-  # Remember to also update the font-family strings (search "JetBrainsMono Nerd Font").
+  # Remember to also update the font-family strings (search "IoskeleyMono Nerd Font").
   # ───────────────────────────────────────────────────────────────────────────
-  rhodium-fonts = prev.nerd-fonts.jetbrains-mono;
+  rhodium-fonts = inputs.nixpkgs-unstable.legacyPackages.${prev.system}.ioskeley-mono.normal-NF;
 }

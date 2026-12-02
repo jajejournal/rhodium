@@ -18,7 +18,7 @@ test_explicit() {
         --image "$HOME/.local/share/wallpapers/dante/wallpaper-01.jpg" \
         --scaling fill \
         --color 1a1a1aff \
-        --font "JetBrains Mono Nerd Font" \
+        --font "IoskeleyMono Nerd Font" \
         --font-size 14 \
         --indicator-radius 80 \
         --indicator-thickness 4 \

@@ -104,6 +104,13 @@
         nerd-fonts.jetbrains-mono
       ];
     };
+    ioskeley-mono = {
+      enable = true;
+      package = pkgs.rhodium-fonts;
+      name = "IoskeleyMono Nerd Font";
+      style = "Monospace";
+      licenseInfo = "Free (SIL OFL)";
+    };
     julia-mono = {
       enable = true;
       package = pkgs.julia-mono;

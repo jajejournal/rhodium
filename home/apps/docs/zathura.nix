@@ -15,7 +15,7 @@
       scroll-step = 100;
 
       # --- UI & Appearance ---
-      font = "${theme.fonts.mono or "JetBrainsMono Nerd Font"} 11";
+      font = "${theme.fonts.mono or "IoskeleyMono Nerd Font"} 11";
       statusbar-home-tilde = true;
       window-title-home-tilde = true;
       window-title-basename = true;

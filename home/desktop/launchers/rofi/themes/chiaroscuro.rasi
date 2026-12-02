@@ -29,7 +29,7 @@ configuration {
 
 // Font
 * {
-    font: "JetBrainsMono NerdFont 13";
+    font: "IoskeleyMono Nerd Font 13";
 }
 
 * {

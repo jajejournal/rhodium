@@ -1,6 +1,7 @@
 {
   lib,
   pkgs,
+  theme,
   ...
 }:
 let
@@ -31,6 +32,24 @@ in
 {
   fonts.fontconfig.enable = true;
   home.packages = enabledFontPackages ++ [ pkgs.rhodium-fonts ];
+
+  # Make the rice font the preferred face for the generic `monospace` family, so
+  # programs that never name a family (GTK apps, unconfigured terminals) pick it
+  # up too. `Symbols Nerd Font Mono` stays behind it as the icon fallback, and
+  # fontconfig still falls through to any font that carries a missing glyph.
+  home.file.".config/fontconfig/conf.d/99-rhodium-fonts.conf".text = ''
+    <?xml version="1.0"?>
+    <!DOCTYPE fontconfig SYSTEM "urn:fontconfig:fonts.dtd">
+    <fontconfig>
+      <alias>
+        <family>monospace</family>
+        <prefer>
+          <family>${theme.fonts.fontFamilyMono}</family>
+          <family>Symbols Nerd Font Mono</family>
+        </prefer>
+      </alias>
+    </fontconfig>
+  '';
 
   # NOTE: List all installed fonts for debugging
   home.file.".local/share/fonts-installed.txt".text =

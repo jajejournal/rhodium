@@ -22,14 +22,14 @@
 
       # --- Font Configuration ---
       font = {
-        normal = [ "JetBrainsMono Nerd Font" ];
+        normal = [ "IoskeleyMono Nerd Font" ];
         size = 12.0;
         hinting = "full";
         edging = "antialias";
 
         # --- Font Features ---
         features = {
-          "JetBrainsMono Nerd Font" = [
+          "IoskeleyMono Nerd Font" = [
             "+ss01" # Alternate a
             "+ss02" # Alternate g
             "+ss03" # Alternate r
